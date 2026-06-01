@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Climate Checker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="weather-card">
+
+            <h1 class="title">Climate Checker</h1>
+
+            <div class="search-box">
+
+                <input type="text" placeholder="Enter city name" id="city">
+
+                <button onclick="getWeather()">
+                    Search
+                </button>
+
+            </div>
+
+            <div class="weather-info">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png" id="icon">
+
+                <h2 id="city-name">Delhi</h2>
+
+                <h1 id="temp">32°C</h1>
+
+                <p id="weather">Clear</p>
+
+                <div class="details">
+
+                    <div class="box">
+                        <h3>Humidity</h3>
+                        <p id="humidity">40%</p>
+                    </div>
+
+                    <div class="box">
+                        <h3>Wind</h3>
+                        <p id="wind">5 km/h</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
